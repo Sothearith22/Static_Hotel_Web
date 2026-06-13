@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  
+  --color-accent-gold: #A68A64;
+  --color-onyx: #222222;
+  --color-surface-taupe: #F1EFED;
+  --color-background: #fbf9f7;
+  --color-primary-brown: #705836;
+  --color-neutral-dark: #1b1c1b;
+  --color-neutral-muted: #5f5e5e;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-neutral-dark);
+  font-family: var(--font-sans);
+}
+
+/* Custom fade-in and smooth slide animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom scrollbar matching quiet luxury aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f1ef;
+}
+::-webkit-scrollbar-thumb {
+  background: #d5cfc9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a68a64;
+}
